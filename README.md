@@ -28,3 +28,7 @@ c++ -std=c++20 -Wall -Wextra -Werror -pedantic \
 ```
 
 New accepted submissions are synced from NeetCode. The index and tests are intentionally maintained by hand so a growing submission count does not replace explanation or verification.
+
+## License
+
+Original solution source code is available under the [MIT License](LICENSE). Problem statements, platform material, and third-party content are excluded as described in [ASSET-LICENSE.md](ASSET-LICENSE.md).
