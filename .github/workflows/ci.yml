@@ -1,0 +1,20 @@
+name: C++ checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with strict warnings
+        run: c++ -std=c++20 -Wall -Wextra -Werror -pedantic tests/two_integer_sum_test.cpp -o /tmp/two_integer_sum_test
+      - name: Run edge-case checks
+        run: /tmp/two_integer_sum_test
